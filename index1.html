@@ -3,55 +3,145 @@
     <head>
       <title>Flipkart</title>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+        <link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 <style>
-      .carousel-container {
-      width:90%;
-      margin:auto;
-    }
+        *{
+   box-sizing:border-box;
+   margin:0;
+   padding:0;
+}
 
-    
-    .carousel-item img {
-      height:400px;       
-      object-fit:cover;    
-      border-radius:20px;
-    }
-
-    .card {
-      width:100%; 
-    }
-
-    .card-img-top{
-      height:200px;
-      width:100%;
-      object-fit:cover;
-    }
-
-    .card:hover {
-      transform:translateY(-10px);
-      transition:0.4s;
-    }
-
-    .product-img {
-      height:220px;
-      width:100%;
-      object-fit:cover;
-    }
+body{
+   font-family:'Segoe UI',Arial,sans-serif;
+   background:#f1f3f6;
+   font-size:13px;
+}
 
 
+
+/* CAROUSEL */
+
+.carousel-container{
+   width:95%;
+   margin:auto;
+}
+
+.carousel-item img{
+   height:260px;
+   object-fit:cover;
+   border-radius:12px;
+}
+
+
+/* TRENDING CARDS */
+
+.card{
+   border:none;
+   border-radius:10px;
+}
+
+.card-img-top{
+   height:160px;
+   width:100%;
+   padding:10px;
+   object-fit:cover;
+}
+
+.card-body{
+   padding:10px;
+}
+
+.card-title{
+   font-size:16px;
+   margin-bottom:4px;
+}
+
+.card-text{
+   font-size:13px;
+}
+
+
+/* PRODUCT SECTION */
+
+.product-box{
+   transition:0.3s;
+}
+
+.product-box:hover{
+   transform:translateY(-5px);
+}
+
+.product-img{
+   height:170px;
+   width:100%;
+   object-fit:cover;
+   border-radius:8px;
+}
+
+h2{
+   font-size:26px;
+}
+
+h4{
+   font-size:22px;
+}
+
+h6{
+   font-size:15px;
+   margin-top:8px;
+}
+
+.image-box{
+   position:relative;
+   width:350px;
+}
+
+.brand-image{
+   width:100%;
+   height:380px;
+   object-fit:cover;
+   border-radius:20px;
+}
+
+.image-text{
+   position:absolute;
+
+   top:20px;
+   left:20px;
+
+   background:lime;
+   padding:8px 15px;
+
+   font-size:28px;
+   font-weight:bold;
+}
 </style>
-
 </head>
 <body>
+
+<header class="sticky-top"> 
+
   
-    
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary px-3 sticky-top">
+  <div class="d-flex justify-content-between bg-white px-4 py-1 text-end ms-5">
+    <div class=" p-2">
+    <img src="https://repository-images.githubusercontent.com/266314748/de7a6180-9dc2-11ea-98e2-f43cec8a752d" width="80" height="30">
+    <img src="https://img-cdn.thepublive.com/fit-in/1200x675/entrackr/media/post_attachments/wp-content/uploads/2024/03/Flipkart-quick-commercce.jpg" width="80" height="30">
+    <img src="https://clipground.com/images/flipkart-logo-clipart-5.jpg" width="80" height="30">
+    </div>
+
+    <span class="fw-bold text-dark me-5" >
+      <i class="bi bi-geo-alt me-1"></i>560102 
+    <a href="" style="text-decoration: none;">Select Delivery Location</a></span>
+  </div>
+<nav class="navbar navbar-expand-lg navbar-light bg-white px-3 ">  
+
+     <div class="container">
 
     <a class="navbar-brand fw-bold">
       <img src="https://pluspng.com/img-png/logo-flipkart-png-flipkart-deals-offers-discounts-and-coupons-online-buy-flipkart-products-at-best-prices-in-india-1200.png" height="50">
     </a>  
      
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+    <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
       <span class="navbar-toggler-icon"></span>
     </button>
 
@@ -59,47 +149,43 @@
   <div class="collapse navbar-collapse" id="navContent">
 
     <form class="d-flex flex-grow-1 mx-3">
-        <input class="form-control rounded-pill" placeholder="Search for Products, Brands and More">
+        <input class="form-control rounded-pill border-blue" placeholder="Search for Products, Brands and More">
     </form>
 
-    <div class="d-flex align-items-center gap-4 text-white">
-        <span class="fw-bold">
-        <i class="bi bi-geo-alt me-1"></i> 560102
-        </span>
 
         
-        <div class="dropdown"> <!-- login -->
-            <a class="nav-link text-white fw-bold dropdown-toggle p-0"
+        <div class="dropdown"> 
+            <a class="nav-link text-dark fw-bold dropdown-toggle p-3"
             data-bs-toggle="dropdown" style="cursor:pointer;">
-            <i class="bi bi-person me-1"></i> Login
+            <i class="bi bi-person me-1 text-dark"></i> Login
             </a>
 
            <ul class="dropdown-menu dropdown-menu-end">
                 <li><a class="dropdown-item" href="#">
-                <i class="bi bi-person me-2"></i> My Profile
+                <i class="bi bi-person me-2 txet-dark"></i> My Profile
                 </a></li>
 
                 <li><a class="dropdown-item" href="#">
-                <i class="bi bi-box-seam me-2"></i> Orders
+                <i class="bi bi-box-seam me-2 text-dark"></i> Orders
                 </a></li>
 
                 <li><a class="dropdown-item" href="#">
-                <i class="bi bi-heart me-2"></i> Wish Lists
+                <i class="bi bi-heart me-2 text-dark"></i> Wish Lists
                 </a></li>
 
                 <li><a class="dropdown-item" href="#">
-                <i class="bi bi-gift me-2"></i> Rewards
+                <i class="bi bi-gift me-2 text-dark"></i> Rewards
                 </a></li>
 
                 <li><a class="dropdown-item" href="#">
-                <i class="bi bi-credit-card me-2"></i> Gift Cards
+                <i class="bi bi-credit-card me-2 text-drak"></i> Gift Cards
                 </a></li>
              </ul>
         </div>
 
        
-        <div class="dropdown"> <!-- MORE -->
-        <a class="nav-link text-white fw-bold dropdown-toggle p-0"
+        <div class="dropdown "> 
+        <a class="nav-link text-dark fw-bold dropdown-toggle p-3"
             data-bs-toggle="dropdown" style="cursor:pointer;">
             More
         </a>
@@ -119,18 +205,102 @@
              </ul>
 
         </div>
-        <!-- CART -->
-            <a class="nav-link text-white fw-bold p-0" href="#">
+      
+            <a class="nav-link text-dark fw-bold p-3" href="#">
             <i class="bi bi-cart3 me-1"></i> Cart
             </a>
+        </div>
+      </div>  
+  </div>
+ </nav>
+
+<!-- CATEGORY SECTION -->
+<div class="container-fluid bg-white py-3 border-top">
+  <div class="d-flex justify-content-between text-center flex-wrap">
+
+    <div>
+      <i class="bi bi-stars fs-3"></i>
+      <p class="mb-0 small">For You</p>
     </div>
+
+    <div>
+      <i class="bi bi-bag fs-3"></i>
+      <p class="mb-0 small">Fashion</p>
     </div>
-    
-    </nav>
-    
+
+    <div>
+      <i class="bi bi-phone fs-3"></i>
+      <p class="mb-0 small">Mobiles</p>
+    </div>
+
+    <div>
+      <i class="bi bi-heart fs-3"></i>
+      <p class="mb-0 small">Beauty</p>
+    </div>
+
+    <div>
+      <i class="bi bi-laptop fs-3"></i>
+      <p class="mb-0 small">Electronics</p>
+    </div>
+
+    <div>
+      <i class="bi bi-house fs-3"></i>
+      <p class="mb-0 small">Home</p>
+    </div>
+
+    <div>
+      <i class="bi bi-tv fs-3"></i>
+      <p class="mb-0 small">Appliances</p>
+    </div>
+
+    <div>
+      <i class="bi bi-controller fs-3"></i>
+      <p class="mb-0 small">Toys</p>
+    </div>
+
+     <div>
+      <i class="bi bi-cup-hot fs-3"></i>
+      <p class="mb-0 small">Food</p>
+    </div>
+
+    <div>
+      <i class="bi bi-book fs-3"></i>
+      <p class="mb-0 small">Books</p>
+    </div>
+
+    <div>
+      <i class="bi bi-lamp fs-3"></i>
+      <p class="mb-0 small">Furniture</p>
+    </div>
+
+    <div>
+      <i class="bi bi-watch fs-3"></i>
+      <p class="mb-0 small">Watches</p>
+    </div>
+
+    <div>
+      <i class="bi bi-bicycle fs-3"></i>
+      <p class="mb-0 small">Sports</p>
+    </div>
+
+    <div>
+      <i class="bi bi-car-front fs-3"></i>
+      <p class="mb-0 small">Vehicles</p>
+    </div>
+
+  </div>
+</div>
+
+  </div>
+</div>
+</header> 
 
 
-  <!--carousels-->
+<div class="container"></div>
+
+<main>
+  <div class="container-fluid" style="max-width:1300px;padding:10px 20px;">
+
   <div class="carousel-container mt-4">
     <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
    
@@ -141,7 +311,7 @@
     </div>
    
 
-    <div class="carousel-inner"><!--images-->
+    <div class="carousel-inner">
 
       <div class="carousel-item active" data-bs-interval="3000">
         <img src="https://s3b.cashify.in/gpro/uploads/2022/08/16211949/Upcoming-Sale-on-Flipkart-1024x512.jpg" class="d-block w-100">
@@ -156,7 +326,6 @@
       </div>
     </div>
 
-    
     <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
       <span class="carousel-control-prev-icon"></span>
     </button>
@@ -166,172 +335,480 @@
     </button>
   </div>
 </div>
+</div>
 
 
+ <section class=" container">
+<section class="Trending p-3 rounded-3 " style="background-color:white">
+  <h2 class="text-black fw-bold"> <i class="bi bi-fire text-danger me-2"></i>Trending Products</h2>
 
-
-<div class="Trending p-3" style="margin:20px; background-color:brown; border-radius: 20px;">
-  <h2 class="text-white fw-bold"> <i class="bi bi-fire text-danger me-2"></i>Trending Products</h2>
-
-  <div class="row g-4 mt-2">
-      <div class="col-md-3">
-      <div class="card h-100">
-        <a href="index.html">
-        <img src="https://images.storychief.com/account_22464/2019-11-1_Pebblebee_HolidayFlatlays-3_73261fe1fe63ce4dd868645d9ab6259f_800.jpg" 
-             class="card-img-top" alt="..."></a>
-        <div class="card-body">
-          <h5 class="card-title text-center">Gadgets</h5>
-          <p class="card-text text-center fw-bold">Early sale live.</p>
-        </div>
-      </div>
+  <div class="d-flex gap-1">
+  <div class="card d-flex flex-column" style="width:16rem">
+    <a href="index.html">
+      <img src="https://images.storychief.com/account_22464/2019-11-1_Pebblebee_HolidayFlatlays-3_73261fe1fe63ce4dd868645d9ab6259f_800.jpg"
+      class="card-img-top"
+      alt="...">
+    </a>
+    <div class="card-body d-flex flex-column justify-content-center">
+      <h5 class="card-title text-center">Gadgets</h5>
+      <p class="card-text text-center fw-bold">Early sale live.</p>
     </div>
-  
+  </div>
+
+    <div class="card d-flex flex-column" style="width:18rem">
+    <a href="index.html">
+      <img src="https://images.storychief.com/account_22464/2019-11-1_Pebblebee_HolidayFlatlays-3_73261fe1fe63ce4dd868645d9ab6259f_800.jpg"
+      class="card-img-top"
+      alt="...">
+    </a>
+    <div class="card-body d-flex flex-column justify-content-center">
+      <h5 class="card-title text-center">Gadgets</h5>
+      <p class="card-text text-center fw-bold">Early sale live.</p>
+    </div>
+  </div>
+
+    <div class="card d-flex flex-column " style="width:18rem">
+    <a href="index.html">
+      <img src="https://images.storychief.com/account_22464/2019-11-1_Pebblebee_HolidayFlatlays-3_73261fe1fe63ce4dd868645d9ab6259f_800.jpg"
+      class="card-img-top"
+      alt="...">
+    </a>
+    <div class="card-body d-flex flex-column justify-content-center">
+      <h5 class="card-title text-center">Gadgets</h5>
+      <p class="card-text text-center fw-bold">Early sale live.</p>
+    </div>
+  </div>
+
+    <div class="card d-flex flex-column " style="width:18rem">
+    <a href="index.html">
+      <img src="https://images.storychief.com/account_22464/2019-11-1_Pebblebee_HolidayFlatlays-3_73261fe1fe63ce4dd868645d9ab6259f_800.jpg"
+      class="card-img-top"
+      alt="...">
+    </a>
+    <div class="card-body d-flex flex-column justify-content-center">
+      <h5 class="card-title text-center">Gadgets</h5>
+      <p class="card-text text-center fw-bold">Early sale live.</p>
+    </div>
+  </div>
+   </div>
+  </div>
+</section>
+</section>
+
+
+
+
+  <!-- BEAUTY PRODUCTS -->
+
+  <section class=" container p-2 mb-2 bg-primary rounded-5" style="border-radius: 20px;">
     
-      <div class="col-md-3">
-      <div class="card h-100">
-         <a href="index.html">
-        <img src="https://cdn.mos.cms.futurecdn.net/N9BoSkkyNkLt8hwHi8Y8iM.jpg" 
-             class="card-img-top" alt="..."></a>
-        <div class="card-body">
-          <h5 class="card-title text-center">Kitchen Accessories</h5>
-          <p class="card-text text-center fw-bold">Flat 50% off</p>
+    <h4 class="fw-bold mb-3"><i class="bi bi-brush me-2"></i>
+            Beauty Products</h4>
+    <div class="inner-section bg-white rounded-1 p-2" style="border-radius: 20px;">
+    <div class="row g-2">
+
+      <div class="col-md-3 col-6">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://images.pexels.com/photos/3800060/pexels-photo-3800060.jpeg?cs=srgb&dl=pexels-oleksandr-p-3800060.jpg&fm=jpg"
+          class="img-fluid rounded product-img">
+          <h6>Brushes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://i.pinimg.com/originals/e0/19/d8/e019d8315175c999c876ba0daf96379d.jpg"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Shades</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.YVS2H2uyqQKlg3J100i0egHaE8?r=0&w=1536&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Perfumes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+        <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.NKu8r3WVHwYXkMY4vhrk8AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Perfumes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+    </div>
+    </div>
+</section>
+
+
+<div class=" container d-flex gap-4 flex-wrap ">
+  <!-- IMAGE 1 -->
+<div>
+  <div class="position-relative m-3">
+
+    <img src="https://tse2.mm.bing.net/th/id/OIP.NKu8r3WVHwYXkMY4vhrk8AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+    class="img-fluid "
+    style="width:200px;
+    height:220px;
+    object-fit:cover;">
+
+    <div class="position-absolute bottom-0 start-50 translate-middle-x
+    bg-danger text-white
+    fw-bold text-center py-2"
+    style="width:100%;
+    font-size:28px;">
+      Just ₹599
+    </div>
+  </div>
+   <h3 class="mt-3  text-center">Sale</h3>
+   </div>
+
+
+<div>
+  <div class="position-relative m-3">
+
+    <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/3b9c2c0f7dcf6e4f.jpg?q=20"
+    class="img-fluid rounded-4"
+    style="width:200px;
+    height:220px;
+    object-fit:cover;">
+
+    <div class="position-absolute bottom-0 start-50 translate-middle-x
+    bg-danger text-white
+    fw-bold text-center py-2"
+    style="width:100%;
+    font-size:28px;">
+
+      From ₹1,099
+    </div>
+  </div>
+   <h3 class="mt-3  text-center">Sale</h3>
+   </div>
+
+
+<div>
+  <div class="position-relative m-3">
+    <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/8f4f8d61b66d4bb8.jpg?q=20"
+    class="img-fluid rounded-4"
+    style="width:200px;
+    height:220px;
+    object-fit:cover;">
+
+    <div class="position-absolute bottom-0 start-50 translate-middle-x
+    bg-danger text-white
+    fw-bold text-center py-2"
+    style="width:100%;
+    font-size:28px;">
+      Just ₹899
+    </div>
+  </div>
+    <h3 class="mt-3  text-center">Sale</h3>
+  </div>
+
+</div>
+
+
+<section class=" container p-2 mb-2 bg-primary rounded-5" style="border-radius: 20px;">
+    <h4 class="fw-bold mb-3"><i class="bi bi-brush me-2"></i>
+            Beauty Products</h4>
+    <div class="inner-section bg-white rounded-1 p-2" style="border-radius: 20px;">
+    <div class="row g-2">
+
+      <div class="col-md-3 col-6">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://images.pexels.com/photos/3800060/pexels-photo-3800060.jpeg?cs=srgb&dl=pexels-oleksandr-p-3800060.jpg&fm=jpg"
+          class="img-fluid rounded product-img">
+          <h6>Brushes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://i.pinimg.com/originals/e0/19/d8/e019d8315175c999c876ba0daf96379d.jpg"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Shades</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+
+      <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.YVS2H2uyqQKlg3J100i0egHaE8?r=0&w=1536&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Perfumes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+
+        <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.NKu8r3WVHwYXkMY4vhrk8AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Perfumes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+    </div>
+    </div>
+</section>
+
+
+<section class=" container p-2 mb-2 bg-warning rounded-5" style="border-radius: 20px;">
+    
+    <h4 class="fw-bold mb-3"><i class="bi bi-brush me-2"></i>
+            Beauty Products</h4>
+    <div class="inner-section bg-white rounded-1 p-2" style="border-radius: 20px;">
+    <div class="row g-2">
+
+      <div class="col-md-3 col-6">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://images.pexels.com/photos/3800060/pexels-photo-3800060.jpeg?cs=srgb&dl=pexels-oleksandr-p-3800060.jpg&fm=jpg"
+          class="img-fluid rounded product-img">
+          <h6>Brushes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+      <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://i.pinimg.com/originals/e0/19/d8/e019d8315175c999c876ba0daf96379d.jpg"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Shades</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+
+      <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.YVS2H2uyqQKlg3J100i0egHaE8?r=0&w=1536&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Perfumes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
+        </div>
+      </div>
+
+
+        <div class="col-md-3 col-6 ">
+        <div class="product-box p-2 bg-light rounded">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.NKu8r3WVHwYXkMY4vhrk8AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+          class="img-fluid rounded product-img">
+          <h6 class="mt-2 ">Perfumes</h6>
+          <p class="fw-bold mb-0">Min 50% off</p>
         </div>
       </div>
     </div>
-
-
-    <div class="col-md-3">
-      <div class="card h-100">
-         <a href="index.html">
-        <img src="https://media.istockphoto.com/id/1366299416/photo/kid-toys-collection-isolated-on-blue-background-teddy-bear-wooden-plastic-and-fluffy.jpg?s=612x612&w=0&k=20&c=5q_Jf65dQuG6Tk69pEBkZWGNDoKEjj3ZlYgLjoaiPWc=" 
-             class="card-img-top" alt="..."></a>
-        <div class="card-body">
-          <h5 class="card-title text-center">Toys</h5>
-          <p class="card-text text-center fw-bold">Up to 30% off</p>
-        </div>
-      </div>
     </div>
+</section>
 
+</main>
 
-    <div class="col-md-3">
-      <div class="card h-100">
-         <a href="index.html">
-        <img src="https://c.ndtvimg.com/2024-01/e8k2e4vo_home-decor_625x300_16_January_24.jpg" 
-             class="card-img-top" alt="..."></a>
-        <div class="card-body">
-          <h5 class="card-title text-center">Home Decors</h5>
-          <p class="card-text text-center fw-bold">Min.50% off</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
 </div>
-
-
-
-<div class="container">
-<div class="row p-3" style="margin: 20px; border-radius: 20px; background-color: rgb(186, 198, 239);">
-  <h3 class="mb-4 fw-bold"><i class="bi bi-brush text-pink me-2"></i>Beauty Products</h3>
-
-  <div class="col text-center">
-    <img src="https://images.pexels.com/photos/3800060/pexels-photo-3800060.jpeg?cs=srgb&dl=pexels-oleksandr-p-3800060.jpg&fm=jpg" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Brushes</h4>
-    <h5>&#8377;2,500</h5>
-     <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-
-  <div class="col text-center">
-    <img src="https://i.pinimg.com/originals/e0/19/d8/e019d8315175c999c876ba0daf96379d.jpg" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Shades</h4>
-    <h5>&#8377;10,000</h5>
-     <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-
-  <div class="col text-center">
-    <img src="https://tse4.mm.bing.net/th/id/OIP.YVS2H2uyqQKlg3J100i0egHaE8?r=0&w=1536&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Perfumes</h4>
-    <h5>&#8377;25,000</h5>
-     <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-    <div class="col text-center">
-    <img src="https://tse2.mm.bing.net/th/id/OIP.NKu8r3WVHwYXkMY4vhrk8AHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Hair Care</h4>
-    <h5>&#8377;999</h5>
-     <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-</div>
-   
-
-
-<div class="row  bg-warning p-3" style="margin: 20px; border-radius: 20px;">
-  <h3 class="mb-4 fw-bold"><i class="bi bi-bag text-primary me-2"></i>Fashion Products</h3>
-
-  <div class="col text-center">
-    <img src="https://blog.fashionphile.com/wp-content/uploads/2022/10/Hero-7.jpg" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Bags</h4>
-    <h5>&#8377;12,999</h5>
-    <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-
-  <div class="col text-center">
-    <img src="https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_750,c_limit/598b1b71-33ef-44e8-9da6-1657fc20773d/image.png" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Shoes</h4>
-    <h5>&#8377;10,000</h5>
-    <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-
-  <div class="col text-center">
-    <img src="https://tse4.mm.bing.net/th/id/OIP.JdI9IDipMhdwES1hjGVM5wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Watch</h4>
-    <h5>&#8377;25,000</h5>
-    <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-    <div class="col text-center">
-    <img src="https://th.bing.com/th/id/R.7de7387d677661dbe041e71b14b0d6ca?rik=PbRtB5GmKoIb2g&riu=http%3a%2f%2fcdn.notonthehighstreet.com%2ffs%2f30%2fe1%2f1b1c-175f-4ab2-bde3-c1b5ec1a8106%2foriginal_mens-bi-fold-leather-wallet.jpg&ehk=dW78p8ejcmzCVX4dulReBUGa2FRBLK6aS1u6BAy1Un8%3d&risl=&pid=ImgRaw&r=0" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Wallet</h4>
-    <h5>&#8377;1199</h5>
-    <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-</div>
-
-
-
-
-
-<div class="row  p-3" style="margin: 20px; border-radius: 20px; background-color: rgb(212, 156, 184);">
-  <h3 class="mb-4 fw-bold"> <i class="bi bi-droplet text-info me-2"></i>Skin Care</h3>
-
-  <div class="col text-center">
-    <img src="https://hips.hearstapps.com/hmg-prod/images/gh-051721-face-wash-1621451242.png?crop=1.00xw:1.00xh;0,0&resize=1200:*" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Face Wash</h4>
-    <h5>&#8377;399</h5>
-    <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-
-  <div class="col text-center">
-    <img src="https://i5.walmartimages.com/asr/b901c419-7bd5-4951-887f-5eb09a06532c.b7e490b1a09c9d8c77ced224f7692a6c.jpeg" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Sunscreen</h4>
-    <h5>&#8377;799</h5>
-    <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-
-  <div class="col text-center">
-    <img src="https://i.pinimg.com/736x/a2/02/d7/a202d7eb6a88a110bd5bbad8e9f1d2a2--skin-routine-facial-toner.jpg" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Toner</h4>
-    <h5>&#8377;799</h5>
-    <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-    <div class="col text-center">
-    <img src="https://images.pexels.com/photos/8131586/pexels-photo-8131586.jpeg?cs=srgb&dl=pexels-ron-lach-8131586.jpg&fm=jpg" class="img-fluid rounded product-img">
-    <h4 class="mt-2 fw-bold">Serum</h4>
-    <h5>&#8377;119</h5>
-    <button class="btn btn-success w-75 btn-cart">Add to Cart</button>
-  </div>
-</div>
-</div>
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
 
+<footer class="bg-dark text-white mt-5 pt-5 pb-4">
+  <div class="container">
+    <div class="row">
+    <div class="col-md-3 mb-4">
+        <h6 class="text-secondary fw-bold mb-3"> ABOUT</h6>
+
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">Contact Us</a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">About Us</a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">Careers
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">Flipkart Stories
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">Press
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      
+
+      <div class="col-md-3 mb-4">
+
+        <h6 class="text-secondary fw-bold mb-3">HELP</h6>
+
+        <ul class="list-unstyled">
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Payments
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Shipping
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Cancellation
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Returns
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              FAQ
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <div class="col-md-3 mb-4">
+
+        <h6 class="text-secondary fw-bold mb-3">
+          POLICY
+        </h6>
+
+        <ul class="list-unstyled">
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Return Policy
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Terms Of Use
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Security
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Privacy
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Sitemap
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <div class="col-md-3 mb-4">
+
+        <h6 class="text-secondary fw-bold mb-3">
+          SOCIAL
+        </h6>
+
+        <ul class="list-unstyled">
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Facebook
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Twitter
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              YouTube
+            </a>
+          </li>
+
+          <li class="mb-2">
+            <a href="#" class="text-white text-decoration-none">
+              Instagram
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+
+    
+
+    <hr class="border-secondary">
+
+    <div class="row text-center text-md-start">
+
+      <div class="col-md-6 mb-2">
+
+        <p class="mb-0">
+          2025 Flipkart Clone | All Rights Reserved
+        </p>
+
+      </div>
+
+      <div class="col-md-6 text-md-end">
+
+        <i class="bi bi-credit-card me-3"></i>
+
+        <i class="bi bi-paypal me-3"></i>
+
+        <i class="bi bi-wallet2 me-3"></i>
+
+        <i class="bi bi-cash-coin"></i>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
     </body>
 </html>
+  
